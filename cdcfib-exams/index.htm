@@ -1,0 +1,57 @@
+# CDCFIB Exams Website (Complete Project)
+
+This project replicates Prof Wiseman’s CDCFIB Practice Test — including full quiz logic, question navigation, timer, scoring, and styling. Below are the files and deployment steps.
+
+---
+
+## 📁 1. index.html
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CDCFIB Exams Practice Test</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>CDCFIB EXAMS PRACTICE TEST</h1>
+    <div id="quiz-container">
+      <div id="question"></div>
+      <ul id="options"></ul>
+      <div class="navigation">
+        <button id="prev">Previous</button>
+        <button id="next">Next</button>
+      </div>
+      <button id="submit">Submit</button>
+      <div id="result"></div>
+    </div>
+    <div id="timer">Time left: <span id="time">10:00</span></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
+
+## 🚀 4. How to Upload to GitHub Pages
+
+```bash
+git init
+git add .
+git commit -m "CDCFIB Exams Website"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/cdcfib-exams.git
+git push -u origin main
+```
+
+Then on GitHub:
+1. Go to **Settings → Pages**
+2. Under **Source**, select **main branch**
+3. Click **Save**
+
+Your live quiz will be available at:
+👉 https://YOUR-USERNAME.github.io/cdcfib-exams/
+
+---
+
+Would you like me to add **20 more CDCFIB questions** and include **an automatic grading result page** next?
